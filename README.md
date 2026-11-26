@@ -1,5 +1,7 @@
 # NEXUS — Space Mission Control
 
+> React Native & Expo · Simulated telemetry and dashboards · FIAP team project.
+
 > **FIAP Global Solution 2026-1 | Space Connect**
 > Disciplina: Cross-Platform Application Development
 > Professor: Hercules Lima Ramos
